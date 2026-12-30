@@ -1,280 +1,81 @@
-<!DOCTYPE html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <title>Rg</title>
-    
-
-  </head>
-    
-  <body>
-  <!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rg App Download</title>
-
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '3410663309106360');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=3410663309106360&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=3410663309106360&ev=PageView&noscript=1"/>
-</noscript>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ratan App –  Games APK</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
-}
-
-body{
-    background:#f7f0d8;
-    padding:20px;
-}
-
-.container{
-    max-width:500px;
-    margin:auto;
-}
-
-.navbar{
-    background:#f9f4e3;
-    border:2px solid #f1dc8d;
-    border-radius:35px;
-    padding:18px 20px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    box-shadow:0 8px 20px rgba(0,0,0,.05);
-}
-
-.logo{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
-
-.logo-icon{
-    width:55px;
-    height:55px;
-    border-radius:50%;
-    background:#ffd400;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#111;
-    font-size:22px;
-}
-
-.logo-text{
-    font-size:20px;
-    font-weight:700;
-    color:#d4a017;
-}
-
-.logo-text span{
-    color:#222;
-}
-
-.menu-btn{
-    width:60px;
-    height:60px;
-    border-radius:50%;
-    background:#f8edd0;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:28px;
-    color:#111;
-}
-
-.card{
-    margin-top:20px;
-    background:#f9f4e3;
-    border:2px solid #f1dc8d;
-    border-radius:40px;
-    padding:25px;
-    text-align:center;
-    box-shadow:0 12px 30px rgba(0,0,0,.08);
-}
-
-.model-img{
-    width:100%;
-    aspect-ratio:1/1.1;
-    min-height:350px;
-    object-fit:cover;
-    border-radius:30px;
-    margin-bottom:25px;
-    display:block;
-}
-
-.btn{
-    width:100%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:15px;
-    background:#111;
-    color:#f4cf58;
-    text-decoration:none;
-    padding:22px;
-    border-radius:50px;
-    margin-top:18px;
-    font-size:20px;
-    font-weight:700;
-    border:none;
-    cursor:pointer;
-    transition:.3s;
-}
-
-.btn:hover{
-    opacity:.9;
-}
-
-.whatsapp-btn{
-    background:#25D366;
-    color:#fff;
-}
-
-.floating-btn{
-    position:fixed;
-    right:20px;
-    bottom:20px;
-    background:#111;
-    color:#f4cf58;
-    text-decoration:none;
-    padding:18px 30px;
-    border-radius:50px;
-    font-size:20px;
-    font-weight:700;
-    display:flex;
-    align-items:center;
-    gap:12px;
-    box-shadow:0 8px 20px rgba(0,0,0,.25);
-    z-index:999;
-}
-
-@media(max-width:480px){
-
-    .model-img{
-        min-height:320px;
-    }
-
-    .btn{
-        font-size:18px;
-        padding:20px;
-    }
-
-    .floating-btn{
-        font-size:18px;
-        padding:16px 24px;
-    }
-}
+:root{--bg:#120b2e;--gold:#e9c46a;--line:rgba(233,196,106,.35)}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Manrope',system-ui,sans-serif;background:radial-gradient(120% 60% at 50% 0,#3a2378,var(--bg) 70%) var(--bg);color:#f7f3ff;line-height:1.6;min-height:100vh}
+main{max-width:440px;margin:auto;padding:36px 22px 120px;text-align:center}
+.logo{width:88px;height:88px;margin:auto;border-radius:26px;display:grid;place-items:center;background:linear-gradient(145deg,#fbe7a8,#c9972f);color:var(--bg);font:700 3rem 'Playfair Display',serif;box-shadow:0 12px 40px rgba(233,196,106,.35)}
+h1{font:700 2.8rem/1.2 'Playfair Display',Georgia,serif;margin-top:18px;color:var(--gold)}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:14px 22px calc(14px + env(safe-area-inset-bottom));background:rgba(18,11,46,.94);border-top:1px solid var(--line)}
+.dl{display:block;max-width:396px;margin:auto;text-align:center;background:linear-gradient(135deg,#fbe7a8,#d4a237);color:var(--bg);font-weight:800;font-size:1.15rem;padding:15px;border-radius:999px;text-decoration:none}
+#chrome{display:none;margin:0 0 20px;color:var(--gold)}
+ol{text-align:left;padding:18px 18px 18px 38px;border:1px solid var(--line);border-radius:18px;margin-top:28px}
+.hp{position:absolute;left:-9999px}
+footer{margin-top:28px;font-size:.82rem;opacity:.75}
+a:focus-visible,button:focus-visible{outline:3px solid #fff}
+footer a{color:inherit}
 </style>
-
 </head>
 <body>
+<main>
+  <div class="logo" aria-hidden="true">R</div>
+  <h1>Ratan App</h1>
+  <p>Quiz games khelo aur apna GK parkho.</p>
 
-<div class="container">
+  <a class="dl" href="ratan-app.apk" download style="margin-top:24px">APK download karein</a>
+  <a id="chrome" href="#">Download nahi ho raha? Chrome mein kholein</a>
+  <a class="hp" id="trap" href="#" tabindex="-1" aria-hidden="true">skip</a>
 
-    <div class="navbar">
+  <ol>
+    <li>Download button dabayein.</li>
+    <li>File kholein. Phone pooche to is browser ko install ki permission dein.</li>
+    <li>Install karke permission wapas band kar dein.</li>
+  </ol>
 
-        <div class="logo">
-            <div class="logo-icon">
-                <i class="fas fa-crown"></i>
-            </div>
-
-            <div class="logo-text">
-                Ratttan<span>-Gams</span>
-            </div>
-        </div>
-
-        <div class="menu-btn">
-            <i class="fas fa-bars"></i>
-        </div>
-
-    </div>
-
-    <div class="card">
-
-        <img src="https://sara777.life/model.jpg" class="model-img" alt="Sara777">
-
-        <a href="https://ratansatta.site/assets/apkk/RATAN.apk"
-           class="btn"
-           download
-           onclick="trackDownload(event, this.href)">
-            <i class="fas fa-download"></i>
-            Download APK
-        </a>
-
-        <a href="https://ratansatta.site/assets/apkk/RATAN.apk"
-           class="btn whatsapp-btn"
-           target="_blank"
-           onclick="fbq('track','Lead');">
-            <i class="fab fa-whatsapp"></i>
-            WhatsApp Support
-        </a>
-
-    </div>
-
-</div>
-
-<a href="https://ratansatta.site/assets/apkk/RATAN.apk"
-   class="floating-btn"
-   download
-   onclick="trackDownload(event, this.href)">
-    <i class="fas fa-download"></i>
-    Get App
-</a>
+  <footer><a href="privacy.html">Privacy Policy</a> | Contact: aapka-email@example.com</footer>
+  <div class="bar">
+  <a class="dl" id="dl" href="ratan-app.apk" download>APK download karein</a>
+  </div>
+</main>
 
 <script>
-function trackDownload(event, url) {
-    event.preventDefault(); // डिफ़ॉल्ट डाउनलोड को रोकें ताकि पिक्सेल कोड रन हो सके
+const PIXEL_ID = '3410663309106360';
 
-    // फेसबुक पिक्सेल 'Subscribe' इवेंट फायर करें
-    fbq('track', 'Subscribe', {
-    value: 200,
-    currency: 'INR'
-});
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', PIXEL_ID);
+fbq('track', 'PageView');
 
-    // एक वर्चुअल लिंक बनाकर बैकग्राउंड में सुरक्षित तरीके से डाउनलोड शुरू करें
-    var link = document.createElement('a');
-    link.href = url;
-    link.setAttribute('download', '');
-    document.body.appendChild(link);
-    
-    // थोड़ा सा समय (100ms) देकर क्लिक करें ताकि ब्राउज़र पिक्सेल रिक्वेस्ट भेज सके
-    setTimeout(function() {
-        link.click();
-        document.body.removeChild(link);
-    }, 100);
+const start = Date.now();
+let touched = false, bot = !!navigator.webdriver;
+['touchstart','pointerdown','scroll'].forEach(ev =>
+  addEventListener(ev, e => { if (e.isTrusted) touched = true; }, {passive:true}));
+document.getElementById('trap').onclick = () => { bot = true; return false; };
+
+
+// Download sabko milega; Meta ko event sirf asli jaisi click par jayega
+document.querySelectorAll('.dl').forEach(a => a.addEventListener('click', e => {
+  const real = e.isTrusted && touched && !bot && Date.now() - start > 2000;
+  let sent = false;
+  try { sent = localStorage.getItem('ratan_dl'); } catch (x) {}
+  if (real && !sent) {
+    fbq('trackCustom', 'ApkDownloadClick');
+    try { localStorage.setItem('ratan_dl', '1'); } catch (x) {}
+  }
+}));
+
+// Facebook/Instagram ke andar wala browser aksar APK rok deta hai
+if (/Android/i.test(navigator.userAgent) && /FBAN|FBAV|Instagram/i.test(navigator.userAgent)) {
+  const c = document.getElementById('chrome');
+  c.style.display = 'block';
+  c.href = 'intent://' + location.host + location.pathname + location.search +
+    '#Intent;scheme=https;package=com.android.chrome;end';
 }
 </script>
-
 </body>
-</html>
-    
-  </body>
-  
 </html>
